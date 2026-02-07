@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Practice Playground</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>JavaScript Practice Set</h1>
+
+  <section>
+    <h2> Counter</h2>
+    <p id="count">0</p>
+    <button onclick="increase()">Increase</button>
+  </section>
+
+  <section>
+    <h2> Show / Hide Text</h2>
+    <button onclick="toggleText()">Toggle Text</button>
+    <p id="hiddenText" class="hidden">Hello! I can be hidden 👀</p>
+  </section>
+
+  <section>
+    <h2> Enable Submit Button</h2>
+    <button id="submitBtn" disabled>Submit</button><br><br>
+    <button onclick="enableSubmit()">Accept Terms</button>
+  </section>
+
+  <section>
+    <h2> Input Validation</h2>
+    <input type="text" id="username" placeholder="Enter username">
+    <button onclick="validateInput()">Submit</button>
+    <p id="error" class="error"></p>
+  </section>
+
+  <section>
+    <h2> Show / Hide Password</h2>
+    <input type="password" id="password">
+    <button onclick="togglePassword()">Show / Hide</button>
+  </section>
+
+  <section>
+    <h2> Like Button</h2>
+    <button id="likeBtn" onclick="toggleLike()">🤍 Like</button>
+  </section>
+
+  <section>
+    <h2> Add Item</h2>
+    <button onclick="addItem()">Add Item</button>
+    <ul id="list"></ul>
+  </section>
+
+  <section>
+    <h2> Prevent Duplicate Click</h2>
+    <button onclick="sendOTP()">Send OTP</button>
+  </section>
+
+  <section>
+    <h2> Change Color Based on Condition</h2>
+    <input type="number" id="score" placeholder="Enter score">
+    <button onclick="checkScore()">Check</button>
+    <div id="resultBox">Result</div>
+  </section>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
